@@ -16,6 +16,10 @@ Activités autour du codage de l'information:
 * [[Codage d'image bitmap: codage run length|Bitmap]]
 * [[Codage d'image vectoriel: jeu des blasons|Blasons]]
 
+Activités autour des algorithmes:
+* [[Le crépier psycho-rigide|Crépier]]
+* [[Les réseaux de tri|Réseaux de tri]]
+
 Activités autour de l'IA:
 * [[IA Symbolique à travers le jeu du Morpion|Morpion]]
 * [[Les ordinateurs ne sont pas intelligents à travers un tour de magie|Magie 21 cartes]]
