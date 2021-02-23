@@ -7,7 +7,7 @@ Ces séquences ont été utilisées pour en formation de formateurs (Master MEEF
 * [[Introduction à l'informatique|Introduction à l'informatique]]
 
 Activités autour du codage de l'information:
-* [[Jeu du Qui est-ce ?|Jeu-du-"Qui-est-ce-?"]]
+* [[Jeu du "Qui est-ce ?"|Jeu-du-"Qui-est-ce-?"]]
 * [[Tour de magie binaire|Tour de magie binaire]]
 * [[Tour de magie codes correcteurs d'erreurs|Tour de magie codes correcteurs]]
 * [[Codage d'image bitmap: télévision|Bitmap-Télévision]]
