@@ -30,14 +30,14 @@ Activité autour de la robotique:
 
 # Références
 
-Numéro Tangente:  http://www.infinimath.com/librairie/descriptif_livre.php?type=magazines&theme=7&soustheme=26&ref=2568#article
-[La page de Marie Duflot Kremer](https://members.loria.fr/MDuflot/)
-[Pixees](https://pixees.fr/wp-content/uploads/2015/04/bilan-informatique-debranchee-avec-grilles1.pdf)
-[La page de Martin Quinson](https://people.irisa.fr/Martin.Quinson/Mediation/)
-[Le livre CSunplugged en français](https://interstices.info/upload/csunplugged/CSUnplugged_fr.pdf)
-https://interstices.info/wp-content/uploads/2018/01/csunplugged_part2_fr.pdf
-[IREM Grenoble](http://www-irem.ujf-grenoble.fr/spip/spip.php?article146)
-[IREM Clermont](http://www.irem.univ-bpclermont.fr/Informatique-sans-Ordinateur)
-[Lilles](https://wikis.univ-lille1.fr/chticode/wiki/mpls/informatique-sans-ordinateur)
-[Londres](https://teachinglondoncomputing.org/)
+* [Numéro Tangente](http://www.infinimath.com/librairie/descriptif_livre.php?type=magazines&theme=7&soustheme=26&ref=2568#article)
+* [La page de Marie Duflot Kremer](https://members.loria.fr/MDuflot/)
+* [Pixees](https://pixees.fr/wp-content/uploads/2015/04/bilan-informatique-debranchee-avec-grilles1.pdf)
+* [La page de Martin Quinson](https://people.irisa.fr/Martin.Quinson/Mediation/)
+* [Le livre CSunplugged en français](https://interstices.info/upload/csunplugged/CSUnplugged_fr.pdf)
+* https://interstices.info/wp-content/uploads/2018/01/csunplugged_part2_fr.pdf
+* [IREM Grenoble](http://www-irem.ujf-grenoble.fr/spip/spip.php?article146)
+* [IREM Clermont](http://www.irem.univ-bpclermont.fr/Informatique-sans-Ordinateur)
+* [Lilles](https://wikis.univ-lille1.fr/chticode/wiki/mpls/informatique-sans-ordinateur)
+* [Londres](https://teachinglondoncomputing.org/)
 
