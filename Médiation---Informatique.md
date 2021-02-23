@@ -38,6 +38,6 @@ Activité autour de la robotique:
 * [IREM Clermont](http://www.irem.univ-bpclermont.fr/Informatique-sans-Ordinateur)
 * [Lilles](https://wikis.univ-lille1.fr/chticode/wiki/mpls/informatique-sans-ordinateur)
 * [Londres](https://teachinglondoncomputing.org/)
-* [La page de Marie Duflot Kremer](https://members.loria.fr/MDuflot/)
+* [La page de Marie Duflot Kremer](https://members.loria.fr/MDuflot/files/med/index.html)
 * [La page de Martin Quinson](https://people.irisa.fr/Martin.Quinson/Mediation/)
 
