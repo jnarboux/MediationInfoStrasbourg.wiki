@@ -31,6 +31,7 @@ Activité autour de la robotique:
 # Liens
 
 * [Numéro Tangente sur l'informatique débranchée](http://www.infinimath.com/librairie/descriptif_livre.php?type=magazines&theme=7&soustheme=26&ref=2568#article)
+* [Série de vidéos](https://www.youtube.com/playlist?list=PLWvGMqXvyJAPSMFgCiy6qVHW9bAPu93X5)
 * [Pixees](https://pixees.fr/wp-content/uploads/2015/04/bilan-informatique-debranchee-avec-grilles1.pdf)
 * [Le livre CSunplugged en français](https://interstices.info/upload/csunplugged/CSUnplugged_fr.pdf)
 * https://interstices.info/wp-content/uploads/2018/01/csunplugged_part2_fr.pdf
