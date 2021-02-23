@@ -24,3 +24,6 @@ Activités autour de l'IA:
 * [[IA Symbolique à travers le jeu du Morpion|Morpion]]
 * [[Les ordinateurs ne sont pas intelligents à travers un tour de magie|Magie 21 cartes]]
 * [[IA par apprentissage à travers le jeu de Nim|NimIA]]
+
+Activité autour de la robotique:
+* [[Jeu du robot|Jeu du robot]]
