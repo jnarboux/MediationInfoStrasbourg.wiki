@@ -28,9 +28,9 @@ Activités autour de l'IA:
 Activité autour de la robotique:
 * [[Jeu du robot|Jeu du robot]]
 
-# Références
+# Liens
 
-* [Numéro Tangente](http://www.infinimath.com/librairie/descriptif_livre.php?type=magazines&theme=7&soustheme=26&ref=2568#article)
+* [Numéro Tangente sur l'informatique débranchée](http://www.infinimath.com/librairie/descriptif_livre.php?type=magazines&theme=7&soustheme=26&ref=2568#article)
 * [La page de Marie Duflot Kremer](https://members.loria.fr/MDuflot/)
 * [Pixees](https://pixees.fr/wp-content/uploads/2015/04/bilan-informatique-debranchee-avec-grilles1.pdf)
 * [La page de Martin Quinson](https://people.irisa.fr/Martin.Quinson/Mediation/)
