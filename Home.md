@@ -39,6 +39,7 @@ Activité autour de la robotique:
 * [Une séquence d'activités débranchées pour les primaires](http://monecole.fr/disciplines/mathematiques/ce-quil-faut-savoir-sur-la-programmation-lalgorithme-le-code-lecole)
 * [Lilles](https://wikis.univ-lille1.fr/chticode/wiki/mpls/informatique-sans-ordinateur)
 * [Londres](https://teachinglondoncomputing.org/)
+* [Manuel 123 codez](https://www.fondation-lamap.org/fr/123codez)
 * [La page de Marie Duflot Kremer](https://members.loria.fr/MDuflot/files/med/index.html)
 * [La page de Martin Quinson](https://people.irisa.fr/Martin.Quinson/Mediation/)
 
