@@ -1,10 +1,12 @@
-Cet activité autour du Jeu du "Qui est-ce ?" aborde principalement les concepts suivants: codage de l'information, algorithme.
-L'activité peut être déclinée du primaire au lycée suivant que l'on pousse jusqu'à l'algorithme d'Hufman ou pas.
+Cet activité autour du Jeu du "Qui est-ce ?" aborde principalement les concepts de codage de l'information et d'algorithme.
+L'activité peut être déclinée du primaire au lycée suivant que l'on pousse jusqu'à l'algorithme d'Huffman ou pas.
 
 ### Documents:
 
+* [Une proposition d'exercice de codage/décodage]()
 * [Les 4 arbres (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/les4arbres.pdf)
-* [Une fiche d'explication]() pour présenter l'activité en mode "salon".
+* [Une fiche d'explication (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/explication.pdf pour présenter l'activité en mode "salon".
+* [Les monstres (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/monstres.pdf)
 * [Les monstres pour une production en masse (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/monstres-tous.pdf)
 * [Le git avec les sources et d'autres fichiers](https://github.com/jnarboux/MediationInfoStrasbourg/tree/master/qui-est-ce)
 
