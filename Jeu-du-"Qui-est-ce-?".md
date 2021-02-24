@@ -3,6 +3,7 @@ L'activité peut être déclinée du primaire au lycée suivant que l'on pousse 
 
 ### Documents:
 
+* [Le fileur de l'activité]()
 * [Une proposition d'exercice de codage/décodage]()
 * [Les 4 arbres (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/les4arbres.pdf)
 * [Une fiche d'explication (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/explication.pdf) pour présenter l'activité en mode "stand".
