@@ -1,4 +1,4 @@
-
+# Informatique débranchée et médiation
 
 Ce document répertorie des séquences d’ateliers d’informatique principalement débranchée permettant d’éclairer des concepts d’informatiques.
 
@@ -33,8 +33,7 @@ Activité autour de la robotique:
 * [Numéro Tangente sur l'informatique débranchée](http://www.infinimath.com/librairie/descriptif_livre.php?type=magazines&theme=7&soustheme=26&ref=2568#article)
 * [Série de vidéos](https://www.youtube.com/playlist?list=PLWvGMqXvyJAPSMFgCiy6qVHW9bAPu93X5)
 * [Pixees](https://pixees.fr/wp-content/uploads/2015/04/bilan-informatique-debranchee-avec-grilles1.pdf)
-* [Le livre CSunplugged en français](https://interstices.info/upload/csunplugged/CSUnplugged_fr.pdf)
-* https://interstices.info/wp-content/uploads/2018/01/csunplugged_part2_fr.pdf
+* [Le livre CSunplugged en français partie 1](https://interstices.info/upload/csunplugged/CSUnplugged_fr.pdf) et [partie 2](https://interstices.info/wp-content/uploads/2018/01/csunplugged_part2_fr.pdf)
 * [IREM Grenoble](http://www-irem.ujf-grenoble.fr/spip/spip.php?article146)
 * [IREM Clermont](http://www.irem.univ-bpclermont.fr/Informatique-sans-Ordinateur)
 * [Lilles](https://wikis.univ-lille1.fr/chticode/wiki/mpls/informatique-sans-ordinateur)
