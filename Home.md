@@ -46,4 +46,5 @@ Activités autour de la crypto et de la sécurité:
 * [Manuel 123 codez](https://www.fondation-lamap.org/fr/123codez)
 * [La page de Marie Duflot Kremer](https://members.loria.fr/MDuflot/files/med/index.html)
 * [La page de Martin Quinson](https://people.irisa.fr/Martin.Quinson/Mediation/)
+* [Informatique débranchée : construire sa pensée informatique sans ordinateur](https://hal.archives-ouvertes.fr/hal-01868132) de Sylvie Alayrangues, Samuel Peltier, et Laurent Signac
 
