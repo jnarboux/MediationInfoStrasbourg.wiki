@@ -5,7 +5,7 @@ L'activité peut être déclinée du primaire au lycée suivant que l'on pousse 
 
 * [Une proposition d'exercice de codage/décodage]()
 * [Les 4 arbres (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/les4arbres.pdf)
-* [Une fiche d'explication (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/explication.pdf) pour présenter l'activité en mode "salon".
+* [Une fiche d'explication (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/explication.pdf) pour présenter l'activité en mode "stand".
 * [Les monstres (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/monstres.pdf)
 * [Les monstres sur 8 pages superposables (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/monstres-tous.pdf) pour une production en masse.
 * [Un arbre où les monstres sont remplacés par des entiers et les questions des billets](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/arbre-binaire08-billets.pdf) 
