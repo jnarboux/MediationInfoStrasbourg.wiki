@@ -17,4 +17,4 @@ On écrit au tableau le nuage de mots obtenus. On relance sous forme de question
 * [Quelques photos pour illustrer l'activité](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/intro-generale-info/photos_histoire_informatique.pdf)
 
 ### Références:
-* [1]: [Les quatre concepts de l'informatique](http://www.lsv.fr/~dowek/Philo/quatre.pdf), Gilles Dowek
+* [1] [Les quatre concepts de l'informatique](http://www.lsv.fr/~dowek/Philo/quatre.pdf), Gilles Dowek
