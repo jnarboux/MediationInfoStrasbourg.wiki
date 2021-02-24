@@ -25,8 +25,11 @@ Activités autour de l'IA:
 * [[Les ordinateurs ne sont pas intelligents à travers un tour de magie|Magie 21 cartes]]
 * [[IA par apprentissage à travers le jeu de Nim|NimIA]]
 
-Activité autour de la robotique:
-* [[Jeu du robot|Jeu du robot]]
+Activités autour de la robotique:
+* [[Jeu du robot (version Gaelle Thomas)|Jeu du robot]]
+
+Activités autour de la crypto et de la sécurité:
+
 
 # Liens
 
