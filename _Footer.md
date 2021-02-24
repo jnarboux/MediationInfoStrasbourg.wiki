@@ -1,1 +1,1 @@
-[[ Menu | Médiation Informatique]]
+[[ Retour au Menu | Médiation Informatique]]
