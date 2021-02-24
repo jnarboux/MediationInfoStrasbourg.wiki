@@ -3,8 +3,8 @@ L'activité peut être déclinée du primaire au lycée suivant que l'on pousse 
 
 ### Documents:
 
-[Les 4 arbres](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/les4arbres.pdf)
-
+* [Les 4 arbres (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/les4arbres.pdf)
+* [Les monstres pour une production en masse (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/lesmonstres.pdf)
 ### Références:
 
 * Une activité similaire autour du "Qui est-ce ?" sans l'algorithme d'Huffman présentée par Marie Duflot-Kremer.
