@@ -40,6 +40,7 @@ Activités autour de la crypto et de la sécurité:
 * [IREM Grenoble](http://www-irem.ujf-grenoble.fr/spip/spip.php?article146)
 * [Groupe Informatique sans ordi de l'IREM Clermont-Ferrand](http://www.irem.univ-bpclermont.fr/Informatique-sans-Ordinateur)
 * [Une séquence d'activités débranchées pour les primaires](http://monecole.fr/disciplines/mathematiques/ce-quil-faut-savoir-sur-la-programmation-lalgorithme-le-code-lecole)
+* [Groupe Informatique sans ordi de Poitier](https://framagit.org/poitiers-infosansordi)
 * [Lilles](https://wikis.univ-lille1.fr/chticode/wiki/mpls/informatique-sans-ordinateur)
 * [Londres](https://teachinglondoncomputing.org/)
 * [Manuel 123 codez](https://www.fondation-lamap.org/fr/123codez)
