@@ -6,10 +6,12 @@ On commence par des questions ouvertes:
 * "Citez des mots liés à l'informatique."
 
 On écrit au tableau le nuage de mots obtenus. On relance sous forme de questions. L'objectif est de faire émerger les quatre concepts mis en lumière par Gilles Dowek:
-* Algorithme
-* Langage
-* Machine
-* Information
+1. Algorithme
+2. Langage
+3. Machine
+4. Information
+
+### Documents:
 
 * [Une proposition de trace écrite pour cette activité](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/intro-generale-info/Fiche_Informatique.docx)
 * [Quelques photos pour illustrer l'activité](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/intro-generale-info/photos_histoire_informatique.pdf)
