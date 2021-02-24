@@ -5,7 +5,7 @@ On commence par des questions ouvertes:
 * "Pour vous qu'est-ce que l'informatique ?"
 * "Citez des mots liés à l'informatique."
 
-On écrit au tableau le nuage de mots obtenus. On relance sous forme de questions. L'objectif est de faire émerger les quatre concepts mis en lumière par Gilles Dowek:
+On écrit au tableau le nuage de mots obtenus. On relance sous forme de questions. L'objectif est de faire émerger les quatre concepts mis en lumière par Gilles Dowek [1]:
 1. Algorithme
 2. Langage
 3. Machine
@@ -17,4 +17,4 @@ On écrit au tableau le nuage de mots obtenus. On relance sous forme de question
 * [Quelques photos pour illustrer l'activité](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/intro-generale-info/photos_histoire_informatique.pdf)
 
 ### Références:
-* [Les quatre concepts de l'informatique](http://www.lsv.fr/~dowek/Philo/quatre.pdf), Gilles Dowek
+* [1]: [Les quatre concepts de l'informatique](http://www.lsv.fr/~dowek/Philo/quatre.pdf), Gilles Dowek
