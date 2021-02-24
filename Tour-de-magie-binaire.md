@@ -1,7 +1,8 @@
 L'objectif de cette activité est de montrer qu'il est possible de représenter n'importe quel nombre uniquement avec des chiffres binaires.
 
 * [Les grilles en 5 bits](https://maths.dis.ac-guyane.fr/IMG/pdf/3cartesmagiques.pdf)
-* [Une page avec des billets en puissance de 2]()
+* [Une page avec des billets en puissance de 2](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-binaire/billets-binaire-recto-verso.pdf)
+* [Une proposition d'exercice de complétion des grilles](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-binaire/fiche_codage_info_prolongement.docx
 
 ### Références:
 
