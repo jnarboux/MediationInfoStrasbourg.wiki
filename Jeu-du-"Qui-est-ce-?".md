@@ -5,7 +5,7 @@ L'activité peut être déclinée du primaire au lycée suivant que l'on pousse 
 
 * [Les 4 arbres (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/les4arbres.pdf)
 * [Une fiche d'explication]() pour présenter l'activité en mode "salon".
-* [Les monstres pour une production en masse (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/lesmonstres.pdf)
+* [Les monstres pour une production en masse (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/monstres-tous.pdf)
 
 ### Références:
 
