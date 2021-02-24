@@ -1,4 +1,13 @@
-Tour de magie binaire.
+L'objectif de cette activité est de montrer qu'il est possible de représenter n'importe quel nombre uniquement avec des chiffres binaires.
 
+* [Les grilles en 5 bits](https://maths.dis.ac-guyane.fr/IMG/pdf/3cartesmagiques.pdf)
+* [Une page avec des billets en puissance de 2]()
 
-Les grilles 
+### Références:
+
+* [ Variante de ce tour basée sur la suite de Fibonacci ](https://blogdemaths.wordpress.com/2013/01/13/un-tour-de-magie-mathematique/)
+* [ Variante du tour avec des drapeaux à la place des nombres ](https://hal.inria.fr/hal-01670180/document)
+* [ L'activité sur "culturemath" ](https://culturemath.ens.fr/thematiques/college/tour-de-magie-binaire)
+* [ L'activité sur Pixees ](https://pixees.fr/transmission-de-pensee-la-magie-du-binaire/)
+* [ Le fiche activité prof l'équipe de l'IREM de Clermont-Ferrand ](http://www.irem.univ-bpclermont.fr/IMG/pdf/1FicheProfCollege.pdf)
+* [ Un article dans le bulletin de l'APMEP par l'IREM de Clermont-Ferrand ](https://publimath.univ-irem.fr/numerisation/AAA/AAA18005/AAA18005.pdf)
