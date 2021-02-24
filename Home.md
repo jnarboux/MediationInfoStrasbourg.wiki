@@ -36,6 +36,7 @@ Activité autour de la robotique:
 * [Le livre CSunplugged en français partie 1](https://interstices.info/upload/csunplugged/CSUnplugged_fr.pdf) et [partie 2](https://interstices.info/wp-content/uploads/2018/01/csunplugged_part2_fr.pdf)
 * [IREM Grenoble](http://www-irem.ujf-grenoble.fr/spip/spip.php?article146)
 * [Groupe Informatique sans ordi de l'IREM Clermont-Ferrand](http://www.irem.univ-bpclermont.fr/Informatique-sans-Ordinateur)
+* [Une séquence d'activités débranchées pour les primaires](http://monecole.fr/disciplines/mathematiques/ce-quil-faut-savoir-sur-la-programmation-lalgorithme-le-code-lecole)
 * [Lilles](https://wikis.univ-lille1.fr/chticode/wiki/mpls/informatique-sans-ordinateur)
 * [Londres](https://teachinglondoncomputing.org/)
 * [La page de Marie Duflot Kremer](https://members.loria.fr/MDuflot/files/med/index.html)
