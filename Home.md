@@ -37,6 +37,7 @@ Activités autour de la crypto et de la sécurité:
 * [Série de vidéos](https://www.youtube.com/playlist?list=PLWvGMqXvyJAPSMFgCiy6qVHW9bAPu93X5)
 * [Pixees](https://pixees.fr/wp-content/uploads/2015/04/bilan-informatique-debranchee-avec-grilles1.pdf)
 * [Le livre CSunplugged en français partie 1](https://interstices.info/upload/csunplugged/CSUnplugged_fr.pdf) et [partie 2](https://interstices.info/wp-content/uploads/2018/01/csunplugged_part2_fr.pdf)
+* [Groupe National Informatique sans ordi de la SIF](https://www.societe-informatique-de-france.fr/mediation/infosansordi/)
 * [Groupe Informatique sans ordi de l'IREM Grenoble](http://www-irem.ujf-grenoble.fr/spip/spip.php?article146)
 * [Groupe Informatique sans ordi de l'IREM Clermont-Ferrand](http://www.irem.univ-bpclermont.fr/Informatique-sans-Ordinateur)
 * [Groupe Informatique sans ordi de Poitiers](https://framagit.org/poitiers-infosansordi)
