@@ -10,5 +10,5 @@ L'objectif de cette activité est de montrer qu'il est possible de représenter 
 * [ Variante du tour avec des drapeaux à la place des nombres par Dorian Mazauric (sous forme d'article) ](https://hal.inria.fr/hal-01670180/document) et
  [ sur le site de Pixees  avec une vidéo ](https://pixees.fr/transmission-de-pensee-la-magie-du-binaire/)
 * [ L'activité sur "Culturemath" ](https://culturemath.ens.fr/thematiques/college/tour-de-magie-binaire)
-* [ Le fiche activité prof l'équipe de l'IREM de Clermont-Ferrand ](http://www.irem.univ-bpclermont.fr/IMG/pdf/1FicheProfCollege.pdf)
+* [ Le fiche activité prof par l'équipe de l'IREM de Clermont-Ferrand ](http://www.irem.univ-bpclermont.fr/IMG/pdf/1FicheProfCollege.pdf) avec des extensions sur comment additionner en binaire
 * [ Un article dans le bulletin de l'APMEP par l'IREM de Clermont-Ferrand ](https://publimath.univ-irem.fr/numerisation/AAA/AAA18005/AAA18005.pdf)
