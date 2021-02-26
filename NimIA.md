@@ -1,6 +1,9 @@
 L'activité que nous avons présentée est une légère variante de l'activité de Marie Duflot Kremer (voir références pour différentes variantes de l'activité). 
 On a décidé de présenter le jeu de la manière suivante: chacun son tour on fait avancer un pion de 1, 2 ou 3 cases, celui qui passe la ligne d'arrivée gagne (ou perd). L'intérêt est que ceux qui connaissent déjà le jeu de Nim ne repère pas tout de suite que c'est le même jeu et d'autre part le lien entre l'état du jeu et le gobelet dans lequel il faut piocher est plus direct pour les plus jeunes.
 
+### Documents:
+
+* [Plan pour découpage laser du socle pour le jeu]()
 
 ### Références:
 
