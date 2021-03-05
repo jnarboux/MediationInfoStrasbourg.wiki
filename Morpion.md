@@ -4,6 +4,10 @@ Les concepts présentés sont: algorithme, IA symbolique, représentation de l'i
 
 ![Arbre -  stratégie gagnante Morpion](https://lh3.googleusercontent.com/pw/ACtC-3fqVYU9ohjTDnOXGALmAWIEawlQI6IUxDamqhxGosw5q3psgjP97TPAknlaWU4Ylem2mnixlKG_ZkSZrHcYV0-sbXU_APkiXIwETllE3EGRt52UPFjkw2kEU_4koa_Io9oXORBzhsRJKIxPqSZZ2yYRlg=w1232-h1642-no?authuser=0)
 
+### Documents:
+
+* [L'arbre de la stratégie gagnante (Wikipedia)](https://en.wikipedia.org/wiki/Tic-tac-toe#/media/File:Tictactoe-X.svg)
+
 ### Références:
 
 * [L'activité version par apprentissage, Machine Menace](https://images.math.cnrs.fr/Une-machine-en-boites-d-allumettes-qui-apprend-a-jouer-au-Morpion.html)
