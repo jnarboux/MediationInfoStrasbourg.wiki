@@ -1,7 +1,7 @@
 
 
 Description d'une activité d'informatique débranchée sur le thème des attaques par "canal auxiliaire".
-Cette activité a été préparée lors de l’École sur la [médiation informatique de la SIF](https://www.societe-informatique-de-france.fr/ecole-mediation-scientifique-en-informatique/) en Juin 2018.  L'idée de l'activité a été proposée par Pascal Lafourcade avec la participation de David Cachera et Cécile Pierrot.
+Cette activité a été préparée lors de l’École sur la [médiation informatique de la SIF](https://www.societe-informatique-de-france.fr/ecole-mediation-scientifique-en-informatique/) en Juin 2018.  L'idée de l'activité a été proposée par Pascal Lafourcade et construite par Maude Pupin et Julien Narboux avec la participation de David Cachera et Cécile Pierrot.
 
 
 # Matériel
