@@ -34,7 +34,7 @@ Activités autour de la robotique:
 
 Activités autour de la crypto et de la sécurité:
 * [Mission cryptographie de Pascal Lafourcade](https://sancy.iut-clermont.uca.fr/~lafourcade/MissionCrypto/Lettre0/) Login: Mission Mdp:Crypto
-* [[Attaques par canaux dérivés|]]
+* [[Attaques par canal auxiliaire|Attaques par canal auxiliaire]] 
 
 # Liens
 
