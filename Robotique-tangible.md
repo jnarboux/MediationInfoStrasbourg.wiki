@@ -26,3 +26,4 @@ Il faudrait continuer ce projet en proposant une implémentation utilisant un ro
 * A Tangible Programming Language for the Educational Robot Thymio, Andrea Mussati, Christian Giang, Alberto Piatti, Francesco Mondada, Proceedings of the IISA 2019 The 10th International Conference on Information, Intelligence, Systems and Applications
 * [Robot Lomo](https://www.indiegogo.com/projects/lomo-the-tangible-coding-game/coming_soon#/)
 * [Un laboratoire entier de programmation tangible !](https://tidal.northwestern.edu/)
+* [Strawbies](https://tidal.northwestern.edu/blog/strawbies/)
