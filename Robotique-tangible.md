@@ -9,6 +9,9 @@ La seconde version utilisant un robot Lego a été développée par Isabelle Win
 Le projet a été présenté à la Fête de la Science 2019.
 
 
+Il faudrait continuer ce projet en proposant une implémentation utilisant un robot moins cher et plus populaire en classe comme les robot Thymio, si vous êtes intéressés contacter Julien Narboux. 
+
+
 ![Photo Programmation Tangible Robot Lego](https://lh3.googleusercontent.com/pw/ACtC-3cyiaqeiyU2Sft5Z_LxO6QgelxYbJglbL43mDFrd4Pz8e26NqW-7oUyke6148pi3BVoy1yCpPGtmsoUDPuffI_FTS1O1k1wM0oPvrxYS7W0sRiU63ZNWTJYT05MYgDJINEzF2xelaTZA3q5ASPYB8pQtA=w1792-h1344-no?authuser=0)
 
 ### Documents:
