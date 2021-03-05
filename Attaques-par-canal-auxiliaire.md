@@ -65,7 +65,7 @@ Si les participants ne trouvent pas la faille, on peut donner une indication:
 
 "Ici notre exemple est simplifié pour que l'on puisse deviner le code en chronométrant grossièrement.
 Mais dans la réalité ce genre de failles ont déjà été exploitées: on peut exploiter par exemple le temps de réponse d'un algorithme qui décide si un code est correct ou non pour obtenir de l'information sur ce code. On peut aussi exploiter la consommation électrique, toutes les instructions exécutées par une carte à puce ne consomment pas forcement la même quantité d'énergie.
-Depuis que ce genre de failles est connu, on essaie de concevoir des puces qui consomment tout le temps la même quantité d'énergie. Pour plus d'informations voir l'article d'Hélène Le Bouder \href{https://interstices.info/jcms/p_91127/des-attaques-informatiques-utilisant-la-physique}{Des attaques informatiques utilisant la physique}
+Depuis que ce genre de failles est connu, on essaie de concevoir des puces qui consomment tout le temps la même quantité d'énergie. Pour plus d'informations voir l'article d'Hélène Le Bouder [Des attaques informatiques utilisant la physique](https://interstices.info/jcms/p_91127/des-attaques-informatiques-utilisant-la-physique)
 "
 
 # Retours d'expériences
