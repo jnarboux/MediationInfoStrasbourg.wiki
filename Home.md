@@ -26,10 +26,14 @@ Activités autour de l'IA:
 * [[IA par apprentissage à travers le jeu de Nim|NimIA]]
 
 Activités autour de la robotique:
-* [[Jeu du robot (version Gaelle Thomas)|Jeu du robot]]
+* [[Jeu du robot |Jeu du robot]] version de Gaelle Thomas et ... introduisant les concepts de capteurs et d'effecteur.
+* [[Jeu du robot idiot](https://pixees.fr/dis-maman-ou-papa-cest-quoi-un-algorithme-dans-ce-monde-numerique-%E2%80%A8/)
+* [[Robotique avec programmation tangible|Robotique tangible]]
+* [[Robot Cubetto|Cubetto]]
 
 Activités autour de la crypto et de la sécurité:
-
+* [Mission cryptographie de Pascal Lafourcade](https://sancy.iut-clermont.uca.fr/~lafourcade/MissionCrypto/Lettre0/) Login: Mission Mdp:Crypto
+* [[Attaques par canaux dérivés|]]
 
 # Liens
 
