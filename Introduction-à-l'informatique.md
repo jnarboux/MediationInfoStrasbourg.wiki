@@ -1,5 +1,5 @@
 
-Cette activité n'est pas de l'informatique débranchée a proprement parler. Il s'agit d'un moment d'introduction. Nous proposons de travailler sur les représentations initiales concernant l'informatique sous la forme d'un dialogue avec le public.
+Cette activité n'est pas de l'informatique débranchée a proprement parler. Il s'agit d'un moment d'introduction. Nous proposons de travailler sur les **représentations initiales** concernant l'informatique sous la forme d'un **dialogue** avec le public.
 
 On commence par des questions ouvertes: 
 * "Pour vous qu'est-ce que l'informatique ?"
