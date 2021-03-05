@@ -1,5 +1,5 @@
 
-![Photo du matériel du jeu](https://photos.google.com/share/AF1QipNWtbG_znaCjtwkmIQWy9o5BPYLPY2e76pdZyJP-gaqCNN5ckCQ55FGKrzTdETsVw/photo/AF1QipNw9nyHnfdlf13uqJw5eLaTlY5I-lA3i45_RijH?key=SEpkQ0t3TVhESFQ0R3dFSzlLQVQ4VmtOdDF5eTN3)
+![Photo du matériel du jeu](https://lh3.googleusercontent.com/pw/ACtC-3c8bxl_mXLDk0TQW2FhfrTW-2Z3X6DMZusluh36I1_Oh3w3KsRH2c2ZhOoGMJyVAqsTF4ynUSYFit-Spg2bh6-CTyNuOwTP32KdgA5kUf74vW10A1d6r9Snv-u-09MaSY7ZoR26OwvxgMUXDKZsmf3R7A=w1792-h1344-no?authuser=0)
 
 ### Documents:
 
