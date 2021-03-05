@@ -1,0 +1,1 @@
+![Photo Programmation Tangible Robot Lego](https://lh3.googleusercontent.com/pw/ACtC-3cyiaqeiyU2Sft5Z_LxO6QgelxYbJglbL43mDFrd4Pz8e26NqW-7oUyke6148pi3BVoy1yCpPGtmsoUDPuffI_FTS1O1k1wM0oPvrxYS7W0sRiU63ZNWTJYT05MYgDJINEzF2xelaTZA3q5ASPYB8pQtA=w1792-h1344-no?authuser=0)
