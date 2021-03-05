@@ -9,3 +9,4 @@ La seconde version utilisant un robot Lego a été développée par Isabelle Win
 
 ### Références:
 * [La programmation tangible (Christian Giang)](https://www.roteco.ch/fr/stories/robots-et-ressources/tpl-la-programmation-tangible/)
+* [Un projet de google sur la programmation tangible](https://projectbloks.withgoogle.com/)
