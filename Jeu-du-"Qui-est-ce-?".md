@@ -4,6 +4,7 @@ L'activité peut être déclinée du primaire au lycée suivant que l'on pousse 
 On peut prolonger en branché en utilisant l'[implémentation du jeu réalisée par Diddi Seddik](https://didiseddik.pages.unistra.fr/projet_master2_didi_seddik_saad_eddine/).
 On peut prolonger sous formes d'[exercices sur la divisibilité]() proposés par Jean-Christophe Grimont.
 
+![Photo du jeu](https://lh3.googleusercontent.com/pw/ACtC-3d_ohppB0TWBebsfYn163B9apPzxsGFgxGPmu9G0DD9nTSGAmmrJOQcxkItQbOdq8pZ2jFd40zUYJH9YBPPXsJ3ja2wVdD19ND7PQzFbe_5L-527S1BPfrzARrYnwlW_5uoGz_49oI4dJJmj5yzayJuKg=w1792-h1196-no?authuser=0)
 
 ### Documents:
 
