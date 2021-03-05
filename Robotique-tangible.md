@@ -24,4 +24,4 @@ Il faudrait continuer ce projet en proposant une implémentation utilisant un ro
 * [Un projet de google sur la programmation tangible](https://projectbloks.withgoogle.com/)
 * [Un article sur la programmation tangible passive](https://www.semanticscholar.org/paper/Tangible-programming-and-informal-science-learning%3A-Horn-Solovey/0f2244c33c5fb812ea9d3830a5d2bca14fc90356)
 * A Tangible Programming Language for the Educational Robot Thymio, Andrea Mussati, Christian Giang, Alberto Piatti, Francesco Mondada, Proceedings of the IISA 2019 The 10th International Conference on Information, Intelligence, Systems and Applications
-
+* [Robot Lomo](https://www.indiegogo.com/projects/lomo-the-tangible-coding-game/coming_soon#/)
