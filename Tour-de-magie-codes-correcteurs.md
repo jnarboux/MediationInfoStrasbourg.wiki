@@ -7,3 +7,4 @@
 ### Références:
 
 * [La page de l'activité sur le site de Marie Duflot Kremer](https://members.loria.fr/MDuflot/files/med/magie.html)
+* [La page de l'activité sur CSUnplugged](https://classic.csunplugged.org/error-detection/)
