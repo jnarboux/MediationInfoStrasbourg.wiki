@@ -23,11 +23,7 @@ C'est une coffre fort mal conçu, vous allez donc peut-être pouvoir trouver la 
 
 ## Exploration du premier coffre
 
-\begin{wrapfigure}{R}{0.3\textwidth}
-\centering
-\includegraphics[width=0.25\textwidth]{digicode-ecole-sif.jpg}
-\end{wrapfigure}
-
+![Photo de l'activité](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/Attaques%20par%20canal%20auxiliaire/digicode-ecole-sif.jpg)
 
 On choisit un code à quatre chiffres, on laisse les participants appuyer sur notre clavier en papier, **dès qu'un chiffre ** est faux on l'indique à l'aide d'un objet ou en faisant un bruit (La question se pose de savoir quel genre de digicode on simule, est-ce que l'on repart à zéro dès qu'un chiffre est faux ou est-ce qu'il faut un temps d'attente entre deux tentatives ?).
 
@@ -55,10 +51,7 @@ Puis, s'ils ne trouvent toujours pas, on peut demander: "Jusqu'à quel nombre pe
 
 "Ok, c'était facile ! Maintenant, je vais vous proposer un deuxième coffre pas très bien conçu non plus. À vous de trouver la combinaison."
 
-\begin{wrapfigure}{R}{0.5\textwidth}
-\centering
-\includegraphics[width=0.45\textwidth]{scratch-digicode.png}
-\end{wrapfigure}
+![Programme Scratch ](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/Attaques%20par%20canal%20auxiliaire/scratch-digicode.png)
 
 Ce coffre est matérialisé par un programme Scratch disponible 
 [ici](https://scratch.mit.edu/projects/228338538/#player).
