@@ -4,8 +4,8 @@ Pour exécuter le programme, un adulte doit prendre en photo celui-ci avec un sm
 L'idée est d'avoir une alternative au robot Cubetto pour moins cher, permettant à plusieurs enfants de programmer le même robot en parallèle sans utiliser de matériel couteux.
 J'ai appris a posteriori que cette idée pouvait s'appeler de la "programmation tangible passive" (voir références ci-dessous).
 
-Un première version du projet a été développée par .
-La seconde version utilisant un robot Lego a été développée par Isabelle Wingert et Maxime Seyer, encadrés par Julien Narboux.
+Un première version du projet a été développée par  en utilisant un robot Vortex.
+La seconde version utilisant un robot Lego a été développée par Isabelle Wingert et Maxime Seyer. Ces projets ont été encadrés par Julien Narboux.
 Le projet a été présenté à la Fête de la Science 2019.
 
 
