@@ -17,7 +17,7 @@ Activités autour du codage de l'information:
 * [[Codage d'image vectoriel: jeu des blasons|Blasons]]
 
 Activités autour des algorithmes:
-* [[Le crépier psycho-rigide|Crépier]]
+* [[Le crépier psycho-rigide|Crépier-psycho-rigide]]
 * [[Les réseaux de tri|Réseaux de tri]]
 * [[Le jeu du cuisinier|Le jeu du cuisinier]]
 
