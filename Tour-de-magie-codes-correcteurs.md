@@ -1,0 +1,9 @@
+
+
+### Documents:
+* [Un quizz sur les codes correcteurs d'erreur](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-code-correcteur/Quizz-vaisseau.pdf*)
+* [Une fiche d'explication à distribuer](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-code-correcteur/tour-magie.pdf)
+
+### Références:
+
+* [La page de l'activité sur le site de Marie Duflot Kremer](https://members.loria.fr/MDuflot/files/med/magie.html)
