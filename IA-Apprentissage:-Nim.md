@@ -5,7 +5,7 @@ On a décidé de présenter le jeu de la manière suivante: chacun son tour on f
 
 ### Documents:
 
-* [Plan pour découpage laser du socle pour le jeu]()
+* [Plan pour découpage laser du socle pour le jeu](https://github.com/jnarboux/MediationInfoStrasbourg/tree/master/ia-nim)
 
 ### Références:
 
