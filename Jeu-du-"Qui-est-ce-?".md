@@ -1,7 +1,8 @@
 Cet activité autour du Jeu du "Qui est-ce ?" aborde principalement les concepts de codage de l'information et d'algorithme.
 L'activité peut être déclinée du primaire au lycée suivant que l'on pousse jusqu'à l'algorithme d'Huffman ou pas.
 
-On peut prolonger en branché en utilisant l'[implémentation réalisée par Diddi Seddik](https://didiseddik.pages.unistra.fr/projet_master2_didi_seddik_saad_eddine/).
+On peut prolonger en branché en utilisant l'[implémentation du jeu réalisée par Diddi Seddik](https://didiseddik.pages.unistra.fr/projet_master2_didi_seddik_saad_eddine/).
+On peut prolonger sous formes d'[exercices sur la divisibilité]() proposés par Jean-Christophe Grimont.
 
 
 ### Documents:
