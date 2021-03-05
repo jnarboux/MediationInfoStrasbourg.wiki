@@ -50,10 +50,8 @@ Puis, s'ils ne trouvent toujours pas, on peut demander: "Jusqu'à quel nombre pe
 
 ## Exploration du deuxième coffre
 
-\begin{wrapfigure}{R}{0.3\textwidth}
-\centering
-\includegraphics[width=0.25\textwidth]{scratch-digicode-screen.png}
-\end{wrapfigure}
+![Image Scratch](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/Attaques%20par%20canal%20auxiliaire/scratch-digicode-screen.png)
+
 
 "Ok, c'était facile ! Maintenant, je vais vous proposer un deuxième coffre pas très bien conçu non plus. À vous de trouver la combinaison."
 
