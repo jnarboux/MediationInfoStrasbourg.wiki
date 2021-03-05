@@ -1,4 +1,4 @@
-Cette mini-activité consiste à jouer au Morpion en utilisant un arbre représentant la stratégie gagnante (ou non perdante). Il s'agit de montrer un exemple d'IA Symbolique par opposition à l'activité sur l'[IA par apprentissage sur une variante du jeu de Nim]().
+Cette mini-activité consiste à jouer au Morpion en utilisant un arbre représentant la stratégie gagnante (ou non perdante). Il s'agit de montrer un exemple d'IA Symbolique par opposition à l'activité sur l'[IA par apprentissage sur une variante du jeu de Nim](NimIA).
 Les concepts présentés sont: algorithme, IA symbolique, représentation de l'information, arbre.
 
 
