@@ -1,0 +1,2 @@
+
+![Photo Robot Cubetto](https://lh3.googleusercontent.com/pw/ACtC-3dZGKOpvaNXrk_5g_tNMe8i8dTE9jaY3v0FO2LEfvIGxde4W1OH-0PpiAhdofXtgmq81fAIJgmW1NLDaT5vtFkkpgw4ehQ4kwadDooV14r_qMrn94jtty0wb1KUVmqauIr5B4D38SM3RdZbaLHEXwBp-g=w1792-h1344-no?authuser=0)
