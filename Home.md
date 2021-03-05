@@ -27,7 +27,7 @@ Activités autour de l'IA:
 
 Activités autour de la robotique:
 * [[Jeu du robot |Jeu du robot]] version de Gaelle Thomas et ... introduisant les concepts de capteurs et d'effecteur.
-* [[Jeu du robot idiot](https://pixees.fr/dis-maman-ou-papa-cest-quoi-un-algorithme-dans-ce-monde-numerique-%E2%80%A8/)
+* [Jeu du robot idiot](https://pixees.fr/dis-maman-ou-papa-cest-quoi-un-algorithme-dans-ce-monde-numerique-%E2%80%A8/)
 * [[Robotique avec programmation tangible|Robotique tangible]]
 * [[Robot Cubetto|Cubetto]]
 
