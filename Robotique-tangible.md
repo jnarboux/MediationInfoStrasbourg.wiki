@@ -11,6 +11,10 @@ Le projet a été présenté à la Fête de la Science 2019.
 
 ![Photo Programmation Tangible Robot Lego](https://lh3.googleusercontent.com/pw/ACtC-3cyiaqeiyU2Sft5Z_LxO6QgelxYbJglbL43mDFrd4Pz8e26NqW-7oUyke6148pi3BVoy1yCpPGtmsoUDPuffI_FTS1O1k1wM0oPvrxYS7W0sRiU63ZNWTJYT05MYgDJINEzF2xelaTZA3q5ASPYB8pQtA=w1792-h1344-no?authuser=0)
 
+### Documents:
+
+* [Le rapport de Isabelle Wingert et Maxime Seyert](https://drive.google.com/drive/folders/18L42U49OesRT_MhgBQiUV81jZJ54hWqb?usp=sharing)
+
 
 ### Références:
 * [La programmation tangible (Christian Giang)](https://www.roteco.ch/fr/stories/robots-et-ressources/tpl-la-programmation-tangible/)
