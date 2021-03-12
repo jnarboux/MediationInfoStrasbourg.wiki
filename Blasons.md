@@ -1,7 +1,7 @@
 
 
 
-Cet activité a été créé par des étudiants de l'ENS Rennes (Benjamin Bordais) sous la direction de 
+Cet activité sur le thème du codage vectoriel des images a été crée par des étudiants de l'ENS Rennes (Benjamin Bordais ?) sous la direction de Martin Quinson.
 
 ### Références: 
 * [Description de l'activité](https://github.com/InfoSansOrdi/blasons/blob/master/Informatique.md)
