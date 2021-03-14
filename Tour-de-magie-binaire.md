@@ -6,6 +6,8 @@ L'objectif de cette activité est de montrer qu'il est possible de représenter 
 * [Une page avec des billets en puissance de 2 (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-binaire/billets-binaire-recto-verso.pdf)
 * [Une proposition d'exercice de complétion des grilles (.docx c'est mal)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-binaire/fiche_codage_info_prolongement.docx)
 
+![Animations billets](https://lh3.googleusercontent.com/pw/ACtC-3eXzjZdHzDuFeJlgNjDGVm6gJPwpaqNx7sbpR88BGG0eB7qcZYyKoZI4BSg-JkqybS_wntV0n15XKm3uNx_TeSvvmpbAxK8JMUveMV8MK4aPenwHrpUgah4eUJ_38GcVIggrQ8DRGpT9iwVEakadxlo9w=w972-h730-no?authuser=0)
+
 ### Références:
 
 * [ Variante de ce tour basée sur la suite de Fibonacci ](https://blogdemaths.wordpress.com/2013/01/13/un-tour-de-magie-mathematique/)
