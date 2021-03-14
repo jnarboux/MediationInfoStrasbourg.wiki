@@ -15,4 +15,4 @@
 
 * [Autre activité pour parler du codage vectoriel: les blason](Blasons)
 * [L'activité sur CSunplugged](https://classic.csunplugged.org/image-representation/)
-* [Des images à télécharger sur CSunplugges](https://csunplugged.org/en/resources/pixel-painter/)
+* [Des images à télécharger sur CSunplugged](https://csunplugged.org/en/resources/pixel-painter/)
