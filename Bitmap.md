@@ -9,6 +9,7 @@
 
 * [Un feuille d'explication pour un usage en mode "salon"](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/codages-run-length/codage_fiche_explications.pdf)
 * [Des images noir et blanc 8*8 pixels à coder](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/codages-run-length/codage_images_tous.pdf)
+* [Le répertoire avec le code pour générer une mosaique et l'exemple de l'ours](https://github.com/jnarboux/MediationInfoStrasbourg/tree/master/mosaique)
 
 ### Références:
 
