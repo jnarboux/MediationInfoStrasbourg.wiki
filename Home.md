@@ -21,8 +21,8 @@ Activités autour des algorithmes:
 * [[Le jeu du cuisinier|Le jeu du cuisinier]]
 
 Activités autour de l'IA:
-* [[IA Symbolique à travers le jeu du Morpion|IA-Symbolique:-Morpion]]
 * [[Les ordinateurs ne sont pas intelligents à travers un tour de magie|Magie 21 cartes]]
+* [[IA Symbolique à travers le jeu du Morpion|IA-Symbolique:-Morpion]]
 * [[IA par apprentissage à travers le jeu de Nim|IA-Apprentissage:-Nim]]
 
 Activités autour de la robotique:
