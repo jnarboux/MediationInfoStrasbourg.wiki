@@ -24,7 +24,7 @@ Activités autour des algorithmes:
 Activités autour de l'IA:
 * [[IA Symbolique à travers le jeu du Morpion|Morpion]]
 * [[Les ordinateurs ne sont pas intelligents à travers un tour de magie|Magie 21 cartes]]
-* [[IA par apprentissage à travers le jeu de Nim|NimIA]]
+* [[IA par apprentissage à travers le jeu de Nim|IA-Apprentissage:-Nim]]
 
 Activités autour de la robotique:
 * [[RoboCoop |RoboCoop]] version de Gaelle Thomas et Paul Baksic introduisant les concepts de capteurs et d'effecteur.
