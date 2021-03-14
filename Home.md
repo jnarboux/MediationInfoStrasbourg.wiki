@@ -38,6 +38,7 @@ Activités autour de la crypto et de la sécurité:
 
 Activités autour du réseau:
 * [Notion de protocole (Anne Gravey)](https://openclassrooms.com/fr/courses/4297411-connecter-le-reseau/4727996-une-activite-debranchee-pour-comprendre-la-notion-de-protocole)
+* [Routage (Marie Duflot-Kremer)](https://members.loria.fr/MDuflot/files/med/routage.html)
 
 # Liens
 
