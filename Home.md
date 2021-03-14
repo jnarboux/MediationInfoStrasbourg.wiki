@@ -1,8 +1,8 @@
 # Informatique débranchée et médiation
 
-Ce document répertorie des séquences d’ateliers d’informatique principalement débranchée permettant d’éclairer des concepts d’informatiques.
+Ce document répertorie des ateliers d’informatique principalement débranchée permettant d’éclairer des concepts d’informatiques.
 
-Ces séquences ont été utilisées pour en formation de formateurs (Master MEEF, MPLS, etc.) ou en animation de plusieurs heures avec des élèves (Partenaire Scientifique pour la Classe, Cordée de la réussite, MathC2+).  Chaque partie correspond à un thème / une séquence / un méta-atelier.
+Ces séquences ont été utilisées en formation de formateurs (Master MEEF, MPLS, etc.) ou en animation de plusieurs heures avec des élèves (Partenaire Scientifique pour la Classe, Cordée de la réussite, MathC2+).  
 
 
 
