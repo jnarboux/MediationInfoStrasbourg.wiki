@@ -22,3 +22,4 @@ et  [Un arbre où les monstres sont remplacés par des entiers et les questions 
 
 * [Une activité similaire](https://members.loria.fr/MDuflot/files/med/quiestce.html) autour du "Qui est-ce ?" sans l'algorithme d'Huffman présentée par Marie Duflot-Kremer.
 * [Une activité autour de l'algorithme d'Huffman]() les célèbres Marmottes de Marie Duflot-Kremer.
+* [Une activité similaire (20 questions)](https://pixees.fr/wp-content/uploads/2014/08/vingt-devinettes.pdf)
