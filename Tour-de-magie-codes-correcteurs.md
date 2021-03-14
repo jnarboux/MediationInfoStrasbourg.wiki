@@ -1,7 +1,7 @@
 ![Photo en situation Fête de la Science.](https://lh3.googleusercontent.com/pw/ACtC-3fnNBCA9tepI-0olMXwtQuQYsHNZY9x6EVDa-tA7WKncvikjb9sItMR0tSpfUq_bWhDdTzeIvKYgg86BkBC9Tz-CuJnjXBmsrAsrHL2JC8SLrkorAxjL20tt6KyPfMqiqsRUDB7uevEcn_C4ixQU3Xoow=w965-h937-no?authuser=0)
 
 ### Documents:
-* [Un quizz sur les codes correcteurs d'erreur](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-code-correcteur/Quizz-vaisseau.pdf*)
+* [Un quizz sur les codes correcteurs d'erreurs](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-code-correcteur/Quizz-vaisseau.pdf*)
 * [Une fiche d'explication à distribuer](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-code-correcteur/tour-magie.pdf)
 
 ### Références:
