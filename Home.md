@@ -36,6 +36,9 @@ Activités autour de la crypto et de la sécurité:
 * [Mission cryptographie de Pascal Lafourcade](https://sancy.iut-clermont.uca.fr/~lafourcade/MissionCrypto/Lettre0/) Login: Mission Mdp:Crypto
 * [[Attaques par canal auxiliaire|Attaques par canal auxiliaire]] 
 
+Activités autour du réseau:
+* [Notion de protocole (Anne Gravey)](https://openclassrooms.com/fr/courses/4297411-connecter-le-reseau/4727996-une-activite-debranchee-pour-comprendre-la-notion-de-protocole)
+
 # Liens
 
 * [Numéro Tangente sur l'informatique débranchée](http://www.infinimath.com/librairie/descriptif_livre.php?type=magazines&theme=7&soustheme=26&ref=2568#article)
