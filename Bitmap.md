@@ -14,5 +14,6 @@
 ### Références:
 
 * [Autre activité pour parler du codage vectoriel: les blason](Blasons)
+* [Cette activité présentée par Marie Duflot-Kremer](https://members.loria.fr/MDuflot/files/med/pixel.html)
 * [L'activité sur CSunplugged](https://classic.csunplugged.org/image-representation/)
 * [Des images à télécharger sur CSunplugged](https://csunplugged.org/en/resources/pixel-painter/)
