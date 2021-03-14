@@ -18,7 +18,6 @@ Activités autour du codage de l'information:
 
 Activités autour des algorithmes:
 * [[Le crépier psycho-rigide|Crépier-psycho-rigide]]
-* [[Les réseaux de tri|Réseaux de tri]]
 * [[Le jeu du cuisinier|Le jeu du cuisinier]]
 
 Activités autour de l'IA:
