@@ -12,7 +12,7 @@ Activités autour du codage de l'information:
 * [[Jeu du "Qui est-ce ?"|Jeu-du-"Qui-est-ce-?"]]
 * [[Tour de magie binaire|Tour de magie binaire]]
 * [[Tour de magie codes correcteurs d'erreurs|Tour de magie codes correcteurs]]
-* [[Codage d'image bitmap: télévision|Bitmap-Télévision]]
+* [Codage d'image bitmap: télévision (IREM Grenoble)](https://irem.univ-grenoble-alpes.fr/medias/fichier/didapro-atelier-television_1582279390594-pdf)
 * [[Codage d'image bitmap: codage run length|Bitmap]]
 * [[Codage d'image vectoriel: jeu des blasons|Blasons]]
 
