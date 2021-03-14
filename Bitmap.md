@@ -13,3 +13,4 @@
 ### Références:
 
 * [Autre activité pour parler du codage vectoriel: les blason](Blasons)
+* [L'activité sur CSunplugged](https://classic.csunplugged.org/image-representation/)
