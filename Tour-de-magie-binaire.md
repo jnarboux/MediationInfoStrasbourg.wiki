@@ -6,6 +6,8 @@ L'objectif de cette activité est de montrer qu'il est possible de représenter 
 * [Une page avec des billets en puissance de 2 (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-binaire/billets-binaire-recto-verso.pdf)
 * [Une proposition d'exercice de complétion des grilles (.docx c'est mal)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-binaire/fiche_codage_info_prolongement.docx)
 
+![Livret Grilles 6bits](https://lh3.googleusercontent.com/pw/ACtC-3cKxbBNyNRI-SZGkEbRtw80ZsNQyaderyu6mgXcr0-G-5FTAOztLbNflZklnX2opu3xQNvZ5FIPrFOpjwiQkjd_kbuH399jIxQh4LWVjFYY4kl0Ea344s5sKECaQKRqUKlC-gE94adHBwnZtQOmrdOAxA=w1224-h1528-no?authuser=0)
+
 ![Animations billets](https://lh3.googleusercontent.com/pw/ACtC-3eXzjZdHzDuFeJlgNjDGVm6gJPwpaqNx7sbpR88BGG0eB7qcZYyKoZI4BSg-JkqybS_wntV0n15XKm3uNx_TeSvvmpbAxK8JMUveMV8MK4aPenwHrpUgah4eUJ_38GcVIggrQ8DRGpT9iwVEakadxlo9w=w972-h730-no?authuser=0)
 
 ### Références:
