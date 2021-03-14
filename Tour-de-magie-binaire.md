@@ -2,6 +2,7 @@ L'objectif de cette activité est de montrer qu'il est possible de représenter 
 
 * [Les grilles en 5 bits (pdf)](https://maths.dis.ac-guyane.fr/IMG/pdf/3cartesmagiques.pdf)
 * [Les grilles en 6 bits sur une page (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-binaire/tour-magie-6bits.pdf) à donner aux élèves pour s'amuser.
+* [Les grilles en 6 bits sur une page version livret à plier (pdf)](https://www.overleaf.com/read/fkgzcddbrmmd) à donner aux élèves pour s'amuser.
 * [Une page avec des billets en puissance de 2 (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-binaire/billets-binaire-recto-verso.pdf)
 * [Une proposition d'exercice de complétion des grilles (.docx c'est mal)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/magie-binaire/fiche_codage_info_prolongement.docx)
 
