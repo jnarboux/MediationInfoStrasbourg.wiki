@@ -8,4 +8,4 @@
 ### Documents:
 
 * [Un feuille d'explication pour un usage en mode "salon"](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/codages-run-length/codage_fiche_explications.pdf)
-* [Des images à coder](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/codages-run-length/codage_images_tous.pdf)
+* [Des images noir et blanc 8*8 pixels à coder](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/codages-run-length/codage_images_tous.pdf)
