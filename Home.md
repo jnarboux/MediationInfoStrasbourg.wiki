@@ -2,7 +2,7 @@
 
 Ce document répertorie des ateliers d’informatique principalement débranchée permettant d’éclairer des concepts d’informatiques.
 
-Ces séquences ont été utilisées en formation de formateurs (Master MEEF, MPLS, etc.) ou en animation de plusieurs heures avec des élèves (Partenaire Scientifique pour la Classe, [Cordée de la réussite "Dédodeuses d'informatique"](https://mathinfo.unistra.fr/admission/lyceen/decodeuses-dinformatique/), MathC2+).  
+Ces séquences ont été utilisées en formation de formateurs (Master MEEF, MPLS, etc.) ou en animation de plusieurs heures avec des élèves (Partenaire Scientifique pour la Classe (option L3 Info), [Cordée de la réussite "Dédodeuses d'informatique"](https://mathinfo.unistra.fr/admission/lyceen/decodeuses-dinformatique/), MathC2+).  
 
 
 
