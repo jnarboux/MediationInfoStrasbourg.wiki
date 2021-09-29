@@ -58,3 +58,5 @@ Activités autour du réseau:
 * [La page de Martin Quinson](https://people.irisa.fr/Martin.Quinson/Mediation/)
 * [Informatique débranchée : construire sa pensée informatique sans ordinateur](https://hal.archives-ouvertes.fr/hal-01868132) de Sylvie Alayrangues, Samuel Peltier, et Laurent Signac
 
+* [Un document sur les stéréotypes de genre](https://www.interface3namur.be/wp-content/uploads/2017/09/Carnet-Interface3Namur-Page-12-09-version-site.pdf)
+
