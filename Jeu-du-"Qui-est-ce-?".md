@@ -9,7 +9,7 @@ On peut prolonger sous formes d'[exercices sur la divisibilité]() proposés par
 ### Documents:
 
 * [Le fileur de l'activité]() TODO
-* [Une proposition d'exercice de codage/décodage]() TODO
+* [Une proposition d'exercice de codage/décodage](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/fiche_huffman.pdf) TODO
 * [Les 4 arbres (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/les4arbres.pdf)
 * [Une fiche d'explication (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/explication.pdf) pour présenter l'activité en mode "stand".
 * [Les monstres (pdf)](https://github.com/jnarboux/MediationInfoStrasbourg/raw/master/qui-est-ce/monstres.pdf)
