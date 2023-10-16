@@ -1,5 +1,8 @@
 # Matériel
 
+
+![Photo du jeu](https://lh3.googleusercontent.com/pw/ADCreHd3tKVx9yN4x-tJMEZEvDI7YyM64QOYTJP9zZMT6ZSI_n32dslb050dOzLGG2f1YI51Aj7XMG5zqm6kKIzbKuhI4kGXV9MtjsNaWu2TLrL8fIIlNwSd5VTa4Gwrt0FKGzzBE1mZfNnLx0dagBxuuq0P_Q=w2174-h1630-s-no?authuser=0)
+
 Le matériel peut-être construit en bois pour une utilisation intensive ou simplement imprimé sur du papier pour une activité ponctuelle en classe.
 
 Tous les documents sont librement utilisables en classe, les suggestions d'améliorations sont les bienvenues, les sources latex sont disponibles [ici] (https://github.com/jnarboux/MediationInfoStrasbourg/tree/master/ordonnancement).
