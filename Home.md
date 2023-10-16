@@ -18,7 +18,7 @@ Activités autour du codage de l'information:
 
 Activités autour des algorithmes:
 * [[Le crépier psycho-rigide|Crépier-psycho-rigide]]
-* [[Le jeu du cuisinier|Le jeu du cuisinier]]
+* [[Le cuisinier pressé|Le cuisinier pressé]]
 
 Activités autour de l'IA:
 * [[Les ordinateurs ne sont pas intelligents à travers un tour de magie|Magie 21 cartes]]
