@@ -21,6 +21,7 @@ Les supports en bois que nous avons réalisé  comportent chacun :
 
 Cette activité a été testée avec le public d'un Village des Sciences à Strasbourg. Le public a été attiré par l'installation. Les visiteurs étaient de tous âges, principalement entre 5 et 16 ans. Ils n'ont pas eu de mal à comprendre les règles. Les enfants à partir de 7-8 ans parviennent à résoudre les défis. Certains ont comparé l'activité au planning des lessives du week-end : couleur/blanc/laine avec lavage et séchage dans deux machines différentes. 
 
-L'activité a été adaptée par la Maison des Mathématiques et de l'informatique pour leur exposition [Dans ma cuisine](https://mmi-lyon.fr/?site_exposition=dans-ma-cuisine)
+L'activité a été adaptée par la Maison des Mathématiques et de l'informatique pour leur exposition [Dans ma cuisine](https://mmi-lyon.fr/?site_exposition=dans-ma-cuisine).
+L'activité a été présentée au Salon de jeux Mathématiques à Paris.
 
 
