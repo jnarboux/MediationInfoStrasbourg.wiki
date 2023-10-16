@@ -1,3 +1,16 @@
+# Introduction
+
+Dans cette activité, nous invitons les participants à résoudre un problème de choix de l'ordre des tâches dans une cuisine en adoptant le mode de pensée Informatique.
+Les solutions possibles à ce problème d'ordonnancement peuvent être représentées par un schéma appelé diagramme de Gantt. Ce type de schéma est abondamment utilisé en gestion de projet et présents dans la quasi totalité des logiciels de gestion de projet. Ils servent à planifier les tâches du projet en les organisant dans le temps les unes par rapport aux autres.
+
+Nous nous trouvons dans une cuisine avec un ensemble de plats à préparer. La préparation d'un plat est décomposée en deux tâches : sa préparation et sa cuisson.
+Nous supposons que le cuisinier ne peut préparer qu'un seul plat à la fois et que le four ne peut accueillir qu'un plat à la fois.
+Mais le cuisinier peut préparer un plat pendant qu'un autre est en train de cuire dans le four.
+
+Les défis qui sont proposés section sont constitués d'un ensemble de plats à préparer.
+Chaque plat est composé de deux tâches : sa préparation et sa cuisson.
+L'objectif est de trouver l'ordre des tâches qui permette de terminer les plats le plus rapidement possible.
+
 # Matériel
 
 
