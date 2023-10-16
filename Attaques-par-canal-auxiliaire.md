@@ -29,6 +29,8 @@ On choisit un code à quatre chiffres, on laisse les participants appuyer sur no
 
 D'expérience avec des élèves de secondes, les participants vont vite commencer à explorer plusieurs code et trouver la solution.
 
+![Photo du jeu](https://lh3.googleusercontent.com/pw/ADCreHd3tKVx9yN4x-tJMEZEvDI7YyM64QOYTJP9zZMT6ZSI_n32dslb050dOzLGG2f1YI51Aj7XMG5zqm6kKIzbKuhI4kGXV9MtjsNaWu2TLrL8fIIlNwSd5VTa4Gwrt0FKGzzBE1mZfNnLx0dagBxuuq0P_Q=w2174-h1630-s-no?authuser=0)
+
 
 ## Analyse de l'exploration du premier coffre.
 
