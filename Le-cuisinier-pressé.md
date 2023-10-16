@@ -5,6 +5,7 @@ Le matériel peut-être construit en bois pour une utilisation intensive ou simp
 Tous les documents sont librement utilisables en classe, les suggestions d'améliorations sont les bienvenues, les sources latex sont disponibles [ici] (https://github.com/jnarboux/MediationInfoStrasbourg/tree/master/ordonnancement).
 
 Les pièces à imprimer [.pdf](https://github.com/jnarboux/MediationInfoStrasbourg/blob/bf60253d88e12e666d94728f77fa59c0ff1c12b8/ordonnancement/modeles.pdf).
+Une fiche A4 recto-verso d'explications: [.pdf](https://github.com/jnarboux/MediationInfoStrasbourg/blob/bf60253d88e12e666d94728f77fa59c0ff1c12b8/ordonnancement/explications.pdf)
 
 Le support  est composé de deux rails permettant de positionner les tâches.
 Les supports en bois que nous avons réalisé  comportent chacun :
@@ -12,7 +13,7 @@ Les supports en bois que nous avons réalisé  comportent chacun :
 - une baguette de 67mm de large qui sert de support,
 - trois baguettes de section carrée de 9x9mm qui servent de guides,
 
- Les tâches (en vert et bleu sur le support) sont alors découpées dans des baguettes de 18mm de large, ce qui laisse 4mm de marge pour coulisser facilement sur le support.
+ Les tâches sont alors découpées dans des baguettes de 18mm de large, ce qui laisse 4mm de marge pour coulisser facilement sur le support.
 
  Une idée d'amélioration du matériel consisterait à avoir une hauteur différente pour les rectangles des tâches de préparation et de cuisson, afin que les participants ne puissent pas les intervertir par erreur.
 
