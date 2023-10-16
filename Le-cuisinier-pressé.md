@@ -2,7 +2,9 @@
 
 Le matériel peut-être construit en bois pour une utilisation intensive ou simplement imprimé sur du papier pour une activité ponctuelle en classe.
 
-Voici le .pdf à imprimer.
+Tous les documents sont librement utilisables en classe, les suggestions d'améliorations sont les bienvenues, les sources latex sont disponibles [ici] (https://github.com/jnarboux/MediationInfoStrasbourg/tree/master/ordonnancement).
+
+Les pièces à imprimer [.pdf](https://github.com/jnarboux/MediationInfoStrasbourg/blob/bf60253d88e12e666d94728f77fa59c0ff1c12b8/ordonnancement/modeles.pdf).
 
 Le support  est composé de deux rails permettant de positionner les tâches.
 Les supports en bois que nous avons réalisé  comportent chacun :
