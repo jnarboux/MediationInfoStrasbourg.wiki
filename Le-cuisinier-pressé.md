@@ -1,4 +1,4 @@
-Auteur: Adrien Krähenbühl, Julien Narboux, Basile Sauvage, Groupe IREM Informatique et Laboratoire ICube, Université de Strasbourg.
+ **Auteurs:** Adrien Krähenbühl, Julien Narboux, Basile Sauvage, Groupe IREM Informatique et Laboratoire ICube, Université de Strasbourg.
 
 # Introduction
 
