@@ -13,6 +13,9 @@ Les défis qui sont proposés section sont constitués d'un ensemble de plats à
 Chaque plat est composé de deux tâches : sa préparation et sa cuisson.
 L'objectif est de trouver l'ordre des tâches qui permette de terminer les plats le plus rapidement possible.
 
+# Défis
+
+
 # Matériel
 
 
