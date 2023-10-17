@@ -1,3 +1,5 @@
+Auteur: Adrien Krähenbühl, Julien Narboux, Basile Sauvage, Groupe IREM Informatique et Laboratoire ICube, Université de Strasbourg.
+
 # Introduction
 
 Dans cette activité, nous invitons les participants à résoudre un problème de choix de l'ordre des tâches dans une cuisine en adoptant le mode de pensée Informatique.
