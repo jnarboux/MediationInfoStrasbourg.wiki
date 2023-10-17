@@ -15,6 +15,21 @@ L'objectif est de trouver l'ordre des tâches qui permette de terminer les plats
 
 # Défis
 
+## Défis 1: Alsacien
+
+![exemple_alsacien.png](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_alsacien.png)
+
+## Défis 2: Boulanger
+
+![exemple_boulanger.png](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_boulanger.png)
+
+## Défis 3: Cantine
+
+![exemple_cantine_scolaire.png](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_cantine_scolaire.png)
+
+## Défis 4: Au four et au moulin
+
+![exemple_four_et_moulin.png](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_four_et_moulin.png)
 
 # Matériel
 
