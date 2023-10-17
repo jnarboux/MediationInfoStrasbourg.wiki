@@ -49,6 +49,8 @@ Les supports en bois que nous avons réalisé  comportent chacun :
 - une baguette de 67mm de large qui sert de support,
 - trois baguettes de section carrée de 9x9mm qui servent de guides,
 
+![baguettes.png](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/baguettes.png)
+
  Les tâches sont alors découpées dans des baguettes de 18mm de large, ce qui laisse 4mm de marge pour coulisser facilement sur le support.
 
  Une idée d'amélioration du matériel consisterait à avoir une hauteur différente pour les rectangles des tâches de préparation et de cuisson, afin que les participants ne puissent pas les intervertir par erreur.
