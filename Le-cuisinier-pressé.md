@@ -17,24 +17,23 @@ L'objectif est de trouver l'ordre des tâches qui permette de terminer les plats
 
 ## Défis 1: Alsacien
 
-![exemple_alsacien.png](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_alsacien.png)
+<img src="https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_alsacien.png" width=400>
 
 ## Défis 2: Boulanger
 
-![exemple_boulanger.png](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_boulanger.png)
+<img src="https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_boulanger.png" width=400>
 
 ## Défis 3: Cantine
 
-![exemple_cantine_scolaire.png](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_cantine_scolaire.png)
+<img src="https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_cantine_scolaire.png" width=400>
 
 ## Défis 4: Au four et au moulin
 
-![exemple_four_et_moulin.png](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_four_et_moulin.png)
+<img src="https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_four_et_moulin.png" width=600>
 
 # Matériel
 
-
-![Photo du jeu](https://lh3.googleusercontent.com/pw/ADCreHd3tKVx9yN4x-tJMEZEvDI7YyM64QOYTJP9zZMT6ZSI_n32dslb050dOzLGG2f1YI51Aj7XMG5zqm6kKIzbKuhI4kGXV9MtjsNaWu2TLrL8fIIlNwSd5VTa4Gwrt0FKGzzBE1mZfNnLx0dagBxuuq0P_Q=w2174-h1630-s-no?authuser=0)
+<img src="https://lh3.googleusercontent.com/pw/ADCreHd3tKVx9yN4x-tJMEZEvDI7YyM64QOYTJP9zZMT6ZSI_n32dslb050dOzLGG2f1YI51Aj7XMG5zqm6kKIzbKuhI4kGXV9MtjsNaWu2TLrL8fIIlNwSd5VTa4Gwrt0FKGzzBE1mZfNnLx0dagBxuuq0P_Q=w2174-h1630-s-no?authuser=0" width=600>
 
 Le matériel peut-être construit en bois pour une utilisation intensive ou simplement imprimé sur du papier pour une activité ponctuelle en classe.
 
@@ -49,7 +48,7 @@ Les supports en bois que nous avons réalisé  comportent chacun :
 - une baguette de 67mm de large qui sert de support,
 - trois baguettes de section carrée de 9x9mm qui servent de guides,
 
-![baguettes.png](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/baguettes.png)
+<img src="https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/baguettes.png" width=400>
 
  Les tâches sont alors découpées dans des baguettes de 18mm de large, ce qui laisse 4mm de marge pour coulisser facilement sur le support.
 
