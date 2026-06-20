@@ -1,6 +1,6 @@
  **Auteurs:** Adrien Krähenbühl, Julien Narboux, Basile Sauvage, Groupe IREM Informatique et Laboratoire ICube, Université de Strasbourg.
 
-# Introduction
+## Introduction
 
 Dans cette activité, nous invitons les participants à résoudre un problème de choix de l'ordre des tâches dans une cuisine en adoptant le mode de pensée Informatique.
 Les solutions possibles à ce problème d'ordonnancement peuvent être représentées par un schéma appelé diagramme de Gantt. Ce type de schéma est abondamment utilisé en gestion de projet et présents dans la quasi totalité des logiciels de gestion de projet. Ils servent à planifier les tâches du projet en les organisant dans le temps les unes par rapport aux autres.
@@ -13,34 +13,37 @@ Les défis qui sont proposés section sont constitués d'un ensemble de plats à
 Chaque plat est composé de deux tâches : sa préparation et sa cuisson.
 L'objectif est de trouver l'ordre des tâches qui permette de terminer les plats le plus rapidement possible.
 
-# Défis
+## Défis
 
-## Défis 1: Alsacien
+### Défis 1: Alsacien
 
 <img src="https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_alsacien.png" width=400>
 
-## Défis 2: Boulanger
+### Défis 2: Boulanger
 
 <img src="https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_boulanger.png" width=400>
 
-## Défis 3: Cantine
+### Défis 3: Cantine
 
 <img src="https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_cantine_scolaire.png" width=400>
 
-## Défis 4: Au four et au moulin
+### Défis 4: Au four et au moulin
 
 <img src="https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/exemple_four_et_moulin.png" width=600>
 
-# Matériel
+## Matériel
 
 <img src="https://lh3.googleusercontent.com/pw/ADCreHd3tKVx9yN4x-tJMEZEvDI7YyM64QOYTJP9zZMT6ZSI_n32dslb050dOzLGG2f1YI51Aj7XMG5zqm6kKIzbKuhI4kGXV9MtjsNaWu2TLrL8fIIlNwSd5VTa4Gwrt0FKGzzBE1mZfNnLx0dagBxuuq0P_Q=w2174-h1630-s-no?authuser=0" width=600>
 
 Le matériel peut-être construit en bois pour une utilisation intensive ou simplement imprimé sur du papier pour une activité ponctuelle en classe.
 
-Tous les documents sont librement utilisables en classe, les suggestions d'améliorations sont les bienvenues, les sources latex sont disponibles [ici] (https://github.com/jnarboux/MediationInfoStrasbourg/tree/master/ordonnancement).
+Tous les documents sont librement utilisables en classe, les suggestions d'améliorations sont les bienvenues.
 
-Les pièces à imprimer [.pdf](https://github.com/jnarboux/MediationInfoStrasbourg/blob/bf60253d88e12e666d94728f77fa59c0ff1c12b8/ordonnancement/modeles.pdf).
-Une fiche A4 recto-verso d'explications: [.pdf](https://github.com/jnarboux/MediationInfoStrasbourg/blob/bf60253d88e12e666d94728f77fa59c0ff1c12b8/ordonnancement/explications.pdf)
+Vous trouverez dans [les sources](https://github.com/jnarboux/MediationInfoStrasbourg/tree/master/ordonnancement) :
+
+- [Les pièces à imprimer](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/modeles.pdf) (en PDF et Latex, sur feuille A4)
+- [Les supports gradués à imprimer](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/ruler.pdf) (en PDF et Latex, sur feuille A3)
+- [Une fiche A4 recto-verso d'explications](https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/explications.pdf)
 
 Le support  est composé de deux rails permettant de positionner les tâches.
 Les supports en bois que nous avons réalisé  comportent chacun :
@@ -50,15 +53,17 @@ Les supports en bois que nous avons réalisé  comportent chacun :
 
 <img src="https://github.com/jnarboux/MediationInfoStrasbourg/blob/master/ordonnancement/baguettes.png" width=400>
 
- Les tâches sont alors découpées dans des baguettes de 18mm de large, ce qui laisse 4mm de marge pour coulisser facilement sur le support.
+Les tâches sont alors découpées dans des baguettes de 18mm de large, ce qui laisse 4mm de marge pour coulisser facilement sur le support.
 
- Une idée d'amélioration du matériel consisterait à avoir une hauteur différente pour les rectangles des tâches de préparation et de cuisson, afin que les participants ne puissent pas les intervertir par erreur.
+Une idée d'amélioration du matériel consisterait à avoir une hauteur différente pour les rectangles des tâches de préparation et de cuisson, afin que les participants ne puissent pas les intervertir par erreur.
 
-# Retour d'expérience
+## Retour d'expérience
 
 Cette activité a été testée avec le public d'un Village des Sciences à Strasbourg. Le public a été attiré par l'installation. Les visiteurs étaient de tous âges, principalement entre 5 et 16 ans. Ils n'ont pas eu de mal à comprendre les règles. Les enfants à partir de 7-8 ans parviennent à résoudre les défis. Certains ont comparé l'activité au planning des lessives du week-end : couleur/blanc/laine avec lavage et séchage dans deux machines différentes. 
 
-L'activité a été adaptée par la Maison des Mathématiques et de l'informatique pour leur exposition [Dans ma cuisine](https://mmi-lyon.fr/?site_exposition=dans-ma-cuisine).
-L'activité a été présentée au Salon de jeux Mathématiques à Paris.
+L'activité a été :
+
+- adaptée par la Maison des Mathématiques et de l'informatique pour leur exposition [Dans ma cuisine](https://mmi-lyon.fr/?site_exposition=dans-ma-cuisine)
+- présentée au Salon de jeux Mathématiques à Paris
 
 
